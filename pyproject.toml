@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persistrank"
+version = "0.1.0"
+description = "Rank Windows autostart persistence entries from Autoruns CSV exports across a fleet, for incident triage"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+persistrank = "persistrank.cli:main"
+
+[tool.setuptools]
+packages = ["persistrank"]
